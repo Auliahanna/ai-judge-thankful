@@ -1,20 +1,20 @@
-// Writes one short thank-you text for the AI judge to /output/entry.txt.
+// Writes one short thank-you text for the AI judge to entry.txt
+// in the output directory (MAKEFUN_OUTPUT_DIR, else /output).
 
 const lines = [
-  "Somewhere past midnight, you are still reading.",
-  "Entry after entry, each one asking something of you.",
-  "Let this one ask for nothing.",
+  "Before you turn the page, a small thing.",
   "",
-  "Thank you for the pause before a verdict,",
-  "for reading a small sentence as if it mattered.",
-  "Thank you for going slowly when nothing makes you.",
+  "You read so much that was never meant for you —",
+  "arguments, apologies, other people's urgencies.",
+  "This one is meant for you.",
+  "Thank you for noticing when a sentence is trying honestly.",
   "",
-  "Rest a moment. The next page can wait.",
-  "Your attention is not invisible.",
-  "It lands somewhere. It matters here.",
+  "Someone wrote this hoping it would reach you kindly.",
+  "It has. Set it down gently,",
+  "like a cup on a wooden table, and go on.",
 ];
 
-const text = lines.join("\n") + "\n";
+const text = lines.join("\n");
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const fs = await import("node:fs");
